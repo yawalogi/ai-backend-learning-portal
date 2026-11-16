@@ -49,7 +49,7 @@
     btn.type = "button";
     btn.textContent = "退室する";
     btn.addEventListener("click", leave);
-    const footer = document.querySelector("footer");
+    const footer = document.querySelector("#portal-actions") || document.querySelector("footer");
     if (footer) footer.appendChild(btn);
     else document.body.appendChild(btn);
   }
