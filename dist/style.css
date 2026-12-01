@@ -17,3 +17,18 @@
  .portal-label{padding-left:10px}
  #portal-actions #portal-leave{padding:5px 8px;font-size:11px}
 }
+
+.lesson-study { margin-top: 1.5rem; }
+.study-point { border-top: 1px solid var(--line); margin-top: 1.6rem; padding-top: .4rem; }
+.study-columns { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1.55fr) minmax(0, .9fr); gap: 1.5rem; }
+.study-columns h4 { margin: 0 0 .5rem; color: var(--blue); }
+.study-columns p { margin: 0 0 .75rem; }
+.study-columns figure { margin: 0; }
+.study-columns img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+.study-columns figcaption { font-size: .8rem; color: #526d7e; }
+.study-columns a, .study-columns summary { color: var(--blue); text-underline-offset: .2em; }
+.study-columns summary { cursor: pointer; margin-bottom: .5rem; }
+.study-columns summary:focus-visible { outline: 3px solid #df8d45; }
+@media (max-width: 800px) {
+  .study-columns { grid-template-columns: 1fr; gap: 1rem; }
+}
