@@ -1,2 +1,6 @@
 .work/
 node_modules/
+
+# Local ReservaStock mail/archive ops (not portal source)
+ops/
+
